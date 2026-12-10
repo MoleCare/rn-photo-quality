@@ -40,7 +40,7 @@ ask before writing the code.
 ## Getting set up
 
 ```bash
-git clone https://github.com/MoleCare/rn-photo-quality.git
+git clone https://github.com/YauhenBichel/rn-photo-quality.git
 cd rn-photo-quality
 npm ci
 ```

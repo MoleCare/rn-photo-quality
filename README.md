@@ -1,6 +1,6 @@
 # @molecare/photo-quality
 
-[![CI](https://github.com/MoleCare/rn-photo-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/MoleCare/rn-photo-quality/actions/workflows/ci.yml)
+[![CI](https://github.com/YauhenBichel/rn-photo-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/YauhenBichel/rn-photo-quality/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@molecare/photo-quality)](https://www.npmjs.com/package/@molecare/photo-quality)
 ![types included](https://img.shields.io/npm/types/@molecare/photo-quality)
 [![licence](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE)
@@ -354,8 +354,8 @@ Thank you to everyone who has helped @molecare/photo-quality.
 
 The list is filled by [Contributors](./.github/workflows/contributors.yml) from
 GitHub commits, bots omitted — never hand-maintained, because a stale list is
-worse than none. [Contributor graph](https://github.com/MoleCare/rn-photo-quality/graphs/contributors) ·
-[good first issue](https://github.com/MoleCare/rn-photo-quality/labels/good%20first%20issue)
+worse than none. [Contributor graph](https://github.com/YauhenBichel/rn-photo-quality/graphs/contributors) ·
+[good first issue](https://github.com/YauhenBichel/rn-photo-quality/labels/good%20first%20issue)
 
 ## License
 

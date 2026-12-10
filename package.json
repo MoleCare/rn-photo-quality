@@ -6,12 +6,12 @@
   "author": "Yauhen Bichel <info@molecare.co.uk> (https://www.molecare.co.uk)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MoleCare/rn-photo-quality.git"
+    "url": "git+https://github.com/YauhenBichel/rn-photo-quality.git"
   },
   "bugs": {
-    "url": "https://github.com/MoleCare/rn-photo-quality/issues"
+    "url": "https://github.com/YauhenBichel/rn-photo-quality/issues"
   },
-  "homepage": "https://github.com/MoleCare/rn-photo-quality#readme",
+  "homepage": "https://github.com/YauhenBichel/rn-photo-quality#readme",
   "keywords": [
     "react-native",
     "expo",
