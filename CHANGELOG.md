@@ -24,6 +24,12 @@ All notable changes to this package are recorded here. The format follows
   rotation; not tilt, and not sideways movement. See "Did the camera move?" in
   the README for the envelope it was checked in.
 
+### Changed
+
+- The repository moved to `YauhenBichel/rn-photo-quality`. The links in the
+  package metadata and the docs point there. The package name
+  `@molecare/photo-quality` is unchanged.
+
 ## 1.0.0
 
 First public release. Breaking changes from 0.x, which was never published.
